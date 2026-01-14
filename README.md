@@ -21,7 +21,7 @@ This MCP server exposes four powerful tools for querying Langfuse:
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/langfuse-mcp.git
+   git clone https://github.com/hchittanuru3/langfuse-mcp.git
    cd langfuse-mcp
    ```
 
