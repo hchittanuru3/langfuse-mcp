@@ -206,23 +206,3 @@ langfuse-mcp/
 ### Timeout errors when fetching traces
 
 The Langfuse API may be slow for large traces. This is normal and the tools will still work for listing and searching traces.
-
-## Technologies
-
-- **[FastMCP](https://github.com/jlowin/fastmcp)** - Fast, Pythonic way to build MCP servers
-- **[Langfuse Python SDK](https://github.com/langfuse/langfuse-python)** - Official Langfuse Python client
-- **[Model Context Protocol](https://modelcontextprotocol.io/)** - Open protocol for AI-application integration
-
-## License
-
-MIT
-
-## Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-## Resources
-
-- [Langfuse Documentation](https://langfuse.com/docs)
-- [Model Context Protocol Documentation](https://modelcontextprotocol.io/docs)
-- [Claude Code Documentation](https://docs.anthropic.com/en/docs/agents/claude-code)
